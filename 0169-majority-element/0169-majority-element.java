@@ -8,18 +8,22 @@ class Solution {
         So I can use int.
         I will use Map!
         it'ii be useful what number is over than half.
-        
+        but theres
         */
-
-        Map<Integer, Integer> count = new HashMap<>();
-        int n = nums.length;
-
-        for (int num : nums) {
-            count.put(num, count.getOrDefault(num, 0) + 1);
-            if (count.get(num) > n / 2) {
-                return num;
+        int candidate =0;
+        int vote =0;
+        for(int i =0; i<nums.length;i++){
+            if(vote==0){
+                candidate = nums[i];
+                vote++;
+            } else{
+                if(candidate!=nums[i]){
+                    vote--;
+                } else{
+                    vote++;
+                }
             }
         }
-        return -1;
+        return candidate;
     }
 }
