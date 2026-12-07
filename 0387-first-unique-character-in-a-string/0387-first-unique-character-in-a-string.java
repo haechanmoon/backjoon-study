@@ -1,12 +1,11 @@
 class Solution {
     public int firstUniqChar(String s) {
-        Map<Character, Integer> map = new HashMap<>();
-        char[] chars = s.toCharArray();
-        for(Character c : chars){
-            map.put(c, map.getOrDefault(c, 0)+1);
-        }
+        int[] lowerCase = new int[26];
         for(int i = 0; i<s.length();i++){
-            if(map.get(s.charAt(i))==1){
+            lowerCase[s.charAt(i)-'a']++;
+        }
+        for(int i = 0 ;i<s.length();i++){
+            if(lowerCase[s.charAt(i)-'a']==1){
                 return i;
             }
         }
