@@ -48,6 +48,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/haechanmoon/backjoon-study/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/haechanmoon/backjoon-study/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
@@ -61,6 +62,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/haechanmoon/backjoon-study/tree/main/0001-two-sum/) | Easy |
+| [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -125,4 +127,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
 <!---LeetCode Topics End-->
