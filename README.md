@@ -120,6 +120,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0007-reverse-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0007-reverse-integer/) | Medium |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
