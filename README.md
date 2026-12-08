@@ -132,6 +132,7 @@
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
+| [0326-power-of-three](https://github.com/haechanmoon/backjoon-study/tree/main/0326-power-of-three/) | Easy |
 | [0412-fizz-buzz](https://github.com/haechanmoon/backjoon-study/tree/main/0412-fizz-buzz/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -174,4 +175,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/haechanmoon/backjoon-study/tree/main/0412-fizz-buzz/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0326-power-of-three](https://github.com/haechanmoon/backjoon-study/tree/main/0326-power-of-three/) | Easy |
 <!---LeetCode Topics End-->
