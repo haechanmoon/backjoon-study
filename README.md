@@ -64,6 +64,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/haechanmoon/backjoon-study/tree/main/0001-two-sum/) | Easy |
+| [0013-roman-to-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0013-roman-to-integer/) | Easy |
 | [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
@@ -88,6 +89,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/haechanmoon/backjoon-study/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/haechanmoon/backjoon-study/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
@@ -129,6 +131,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0007-reverse-integer/) | Medium |
+| [0013-roman-to-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
