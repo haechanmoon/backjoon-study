@@ -124,6 +124,7 @@
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
+| [0191-number-of-1-bits](https://github.com/haechanmoon/backjoon-study/tree/main/0191-number-of-1-bits/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,6 +153,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/haechanmoon/backjoon-study/tree/main/0136-single-number/) | Easy |
+| [0191-number-of-1-bits](https://github.com/haechanmoon/backjoon-study/tree/main/0191-number-of-1-bits/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
