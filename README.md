@@ -107,6 +107,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/haechanmoon/backjoon-study/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/haechanmoon/backjoon-study/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 ## Stack
@@ -143,6 +144,7 @@
 | [0013-roman-to-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
+| [0070-climbing-stairs](https://github.com/haechanmoon/backjoon-study/tree/main/0070-climbing-stairs/) | Easy |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
 | [0326-power-of-three](https://github.com/haechanmoon/backjoon-study/tree/main/0326-power-of-three/) | Easy |
 | [0412-fizz-buzz](https://github.com/haechanmoon/backjoon-study/tree/main/0412-fizz-buzz/) | Easy |
@@ -243,4 +245,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/haechanmoon/backjoon-study/tree/main/0278-first-bad-version/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/haechanmoon/backjoon-study/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
