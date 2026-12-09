@@ -204,20 +204,24 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0098-validate-binary-search-tree/) | Medium |
+| [0101-symmetric-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0098-validate-binary-search-tree/) | Medium |
+| [0101-symmetric-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0101-symmetric-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0098-validate-binary-search-tree/) | Medium |
+| [0101-symmetric-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
