@@ -52,6 +52,7 @@
 | [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
+| [0088-merge-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/haechanmoon/backjoon-study/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
@@ -75,6 +76,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -83,6 +85,7 @@
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0088-merge-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/haechanmoon/backjoon-study/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/haechanmoon/backjoon-study/tree/main/0141-linked-list-cycle/) | Easy |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
