@@ -62,6 +62,7 @@
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/haechanmoon/backjoon-study/tree/main/0198-house-robber/) | Medium |
+| [0204-count-primes](https://github.com/haechanmoon/backjoon-study/tree/main/0204-count-primes/) | Medium |
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/haechanmoon/backjoon-study/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0283-move-zeroes/) | Easy |
@@ -161,6 +162,7 @@
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/haechanmoon/backjoon-study/tree/main/0070-climbing-stairs/) | Easy |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
+| [0204-count-primes](https://github.com/haechanmoon/backjoon-study/tree/main/0204-count-primes/) | Medium |
 | [0268-missing-number](https://github.com/haechanmoon/backjoon-study/tree/main/0268-missing-number/) | Easy |
 | [0326-power-of-three](https://github.com/haechanmoon/backjoon-study/tree/main/0326-power-of-three/) | Easy |
 | [0384-shuffle-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0384-shuffle-an-array/) | Medium |
@@ -282,4 +284,24 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0384-shuffle-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0384-shuffle-an-array/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/haechanmoon/backjoon-study/tree/main/0204-count-primes/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/haechanmoon/backjoon-study/tree/main/0204-count-primes/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/haechanmoon/backjoon-study/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/haechanmoon/backjoon-study/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/haechanmoon/backjoon-study/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
