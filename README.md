@@ -125,6 +125,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/haechanmoon/backjoon-study/tree/main/0020-valid-parentheses/) | Easy |
+| [0155-min-stack](https://github.com/haechanmoon/backjoon-study/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/haechanmoon/backjoon-study/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -275,6 +276,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/haechanmoon/backjoon-study/tree/main/0155-min-stack/) | Medium |
 | [0384-shuffle-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0384-shuffle-an-array/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
