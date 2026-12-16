@@ -54,6 +54,7 @@
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/haechanmoon/backjoon-study/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
+| [0073-set-matrix-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0088-merge-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/haechanmoon/backjoon-study/tree/main/0118-pascals-triangle/) | Easy |
@@ -75,6 +76,7 @@
 | [0001-two-sum](https://github.com/haechanmoon/backjoon-study/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0013-roman-to-integer/) | Easy |
 | [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0141-linked-list-cycle](https://github.com/haechanmoon/backjoon-study/tree/main/0141-linked-list-cycle/) | Easy |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
@@ -190,6 +192,7 @@
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0073-set-matrix-zeroes/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
