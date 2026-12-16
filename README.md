@@ -48,6 +48,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/haechanmoon/backjoon-study/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/haechanmoon/backjoon-study/tree/main/0014-longest-common-prefix/) | Easy |
+| [0015-3sum](https://github.com/haechanmoon/backjoon-study/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
@@ -83,6 +84,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/haechanmoon/backjoon-study/tree/main/0015-3sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
@@ -91,6 +93,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/haechanmoon/backjoon-study/tree/main/0015-3sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/haechanmoon/backjoon-study/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
