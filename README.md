@@ -52,6 +52,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
+| [0049-group-anagrams](https://github.com/haechanmoon/backjoon-study/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/haechanmoon/backjoon-study/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0073-set-matrix-zeroes/) | Medium |
@@ -76,6 +77,7 @@
 | [0001-two-sum](https://github.com/haechanmoon/backjoon-study/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0013-roman-to-integer/) | Easy |
 | [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
+| [0049-group-anagrams](https://github.com/haechanmoon/backjoon-study/tree/main/0049-group-anagrams/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0141-linked-list-cycle](https://github.com/haechanmoon/backjoon-study/tree/main/0141-linked-list-cycle/) | Easy |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
@@ -87,6 +89,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/haechanmoon/backjoon-study/tree/main/0015-3sum/) | Medium |
+| [0049-group-anagrams](https://github.com/haechanmoon/backjoon-study/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
@@ -115,6 +118,7 @@
 | [0014-longest-common-prefix](https://github.com/haechanmoon/backjoon-study/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/haechanmoon/backjoon-study/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0049-group-anagrams](https://github.com/haechanmoon/backjoon-study/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/haechanmoon/backjoon-study/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/haechanmoon/backjoon-study/tree/main/0344-reverse-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0387-first-unique-character-in-a-string/) | Easy |
