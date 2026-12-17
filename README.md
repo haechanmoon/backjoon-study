@@ -145,6 +145,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/haechanmoon/backjoon-study/tree/main/0020-valid-parentheses/) | Easy |
+| [0094-binary-tree-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0155-min-stack](https://github.com/haechanmoon/backjoon-study/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/haechanmoon/backjoon-study/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Bracket Sequences
@@ -263,6 +264,7 @@
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0101-symmetric-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
@@ -271,6 +273,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0101-symmetric-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
@@ -283,6 +286,7 @@
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0101-symmetric-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
