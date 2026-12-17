@@ -275,6 +275,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/haechanmoon/backjoon-study/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -282,6 +283,7 @@
 | [0098-validate-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0101-symmetric-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/haechanmoon/backjoon-study/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -300,11 +302,13 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/haechanmoon/backjoon-study/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/haechanmoon/backjoon-study/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
