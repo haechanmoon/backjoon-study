@@ -51,6 +51,7 @@
 | [0015-3sum](https://github.com/haechanmoon/backjoon-study/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
+| [0046-permutations](https://github.com/haechanmoon/backjoon-study/tree/main/0046-permutations/) | Medium |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/haechanmoon/backjoon-study/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/haechanmoon/backjoon-study/tree/main/0053-maximum-subarray/) | Medium |
@@ -368,4 +369,5 @@
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/haechanmoon/backjoon-study/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/haechanmoon/backjoon-study/tree/main/0022-generate-parentheses/) | Medium |
+| [0046-permutations](https://github.com/haechanmoon/backjoon-study/tree/main/0046-permutations/) | Medium |
 <!---LeetCode Topics End-->
