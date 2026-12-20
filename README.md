@@ -57,6 +57,7 @@
 | [0053-maximum-subarray](https://github.com/haechanmoon/backjoon-study/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0078-subsets](https://github.com/haechanmoon/backjoon-study/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0088-merge-sorted-array/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
@@ -201,6 +202,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/haechanmoon/backjoon-study/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/haechanmoon/backjoon-study/tree/main/0136-single-number/) | Easy |
 | [0190-reverse-bits](https://github.com/haechanmoon/backjoon-study/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/haechanmoon/backjoon-study/tree/main/0191-number-of-1-bits/) | Easy |
@@ -370,4 +372,5 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/haechanmoon/backjoon-study/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/haechanmoon/backjoon-study/tree/main/0022-generate-parentheses/) | Medium |
 | [0046-permutations](https://github.com/haechanmoon/backjoon-study/tree/main/0046-permutations/) | Medium |
+| [0078-subsets](https://github.com/haechanmoon/backjoon-study/tree/main/0078-subsets/) | Medium |
 <!---LeetCode Topics End-->
