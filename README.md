@@ -58,6 +58,7 @@
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0078-subsets](https://github.com/haechanmoon/backjoon-study/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/haechanmoon/backjoon-study/tree/main/0079-word-search/) | Medium |
 | [0088-merge-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0088-merge-sorted-array/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
@@ -134,6 +135,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0038-count-and-say](https://github.com/haechanmoon/backjoon-study/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/haechanmoon/backjoon-study/tree/main/0049-group-anagrams/) | Medium |
+| [0079-word-search](https://github.com/haechanmoon/backjoon-study/tree/main/0079-word-search/) | Medium |
 | [0125-valid-palindrome](https://github.com/haechanmoon/backjoon-study/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/haechanmoon/backjoon-study/tree/main/0344-reverse-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -220,6 +222,7 @@
 | [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0079-word-search](https://github.com/haechanmoon/backjoon-study/tree/main/0079-word-search/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -287,6 +290,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/haechanmoon/backjoon-study/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0101-symmetric-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0101-symmetric-tree/) | Easy |
@@ -373,4 +377,5 @@
 | [0022-generate-parentheses](https://github.com/haechanmoon/backjoon-study/tree/main/0022-generate-parentheses/) | Medium |
 | [0046-permutations](https://github.com/haechanmoon/backjoon-study/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/haechanmoon/backjoon-study/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/haechanmoon/backjoon-study/tree/main/0079-word-search/) | Medium |
 <!---LeetCode Topics End-->
