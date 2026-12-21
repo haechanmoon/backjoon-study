@@ -57,6 +57,7 @@
 | [0053-maximum-subarray](https://github.com/haechanmoon/backjoon-study/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0075-sort-colors](https://github.com/haechanmoon/backjoon-study/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/haechanmoon/backjoon-study/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/haechanmoon/backjoon-study/tree/main/0079-word-search/) | Medium |
 | [0088-merge-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0088-merge-sorted-array/) | Easy |
@@ -99,6 +100,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/haechanmoon/backjoon-study/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/haechanmoon/backjoon-study/tree/main/0049-group-anagrams/) | Medium |
+| [0075-sort-colors](https://github.com/haechanmoon/backjoon-study/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
@@ -112,6 +114,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/haechanmoon/backjoon-study/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0075-sort-colors](https://github.com/haechanmoon/backjoon-study/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/haechanmoon/backjoon-study/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/haechanmoon/backjoon-study/tree/main/0141-linked-list-cycle/) | Easy |
@@ -378,4 +381,12 @@
 | [0046-permutations](https://github.com/haechanmoon/backjoon-study/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/haechanmoon/backjoon-study/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/haechanmoon/backjoon-study/tree/main/0079-word-search/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/haechanmoon/backjoon-study/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/haechanmoon/backjoon-study/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
