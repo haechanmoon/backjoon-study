@@ -67,6 +67,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/haechanmoon/backjoon-study/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0136-single-number](https://github.com/haechanmoon/backjoon-study/tree/main/0136-single-number/) | Easy |
+| [0162-find-peak-element](https://github.com/haechanmoon/backjoon-study/tree/main/0162-find-peak-element/) | Medium |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/haechanmoon/backjoon-study/tree/main/0198-house-robber/) | Medium |
@@ -219,6 +220,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0162-find-peak-element](https://github.com/haechanmoon/backjoon-study/tree/main/0162-find-peak-element/) | Medium |
 | [0268-missing-number](https://github.com/haechanmoon/backjoon-study/tree/main/0268-missing-number/) | Easy |
 | [0278-first-bad-version](https://github.com/haechanmoon/backjoon-study/tree/main/0278-first-bad-version/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
