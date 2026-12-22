@@ -157,6 +157,7 @@
 | [0005-longest-palindromic-substring](https://github.com/haechanmoon/backjoon-study/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/haechanmoon/backjoon-study/tree/main/0022-generate-parentheses/) | Medium |
 | [0053-maximum-subarray](https://github.com/haechanmoon/backjoon-study/tree/main/0053-maximum-subarray/) | Medium |
+| [0062-unique-paths](https://github.com/haechanmoon/backjoon-study/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/haechanmoon/backjoon-study/tree/main/0070-climbing-stairs/) | Easy |
 | [0118-pascals-triangle](https://github.com/haechanmoon/backjoon-study/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/haechanmoon/backjoon-study/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -206,6 +207,7 @@
 | [0007-reverse-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0007-reverse-integer/) | Medium |
 | [0013-roman-to-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
+| [0062-unique-paths](https://github.com/haechanmoon/backjoon-study/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/haechanmoon/backjoon-study/tree/main/0070-climbing-stairs/) | Easy |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
@@ -413,4 +415,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/haechanmoon/backjoon-study/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
