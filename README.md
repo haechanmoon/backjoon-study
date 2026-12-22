@@ -50,6 +50,7 @@
 | [0014-longest-common-prefix](https://github.com/haechanmoon/backjoon-study/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/haechanmoon/backjoon-study/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0036-valid-sudoku](https://github.com/haechanmoon/backjoon-study/tree/main/0036-valid-sudoku/) | Medium |
 | [0046-permutations](https://github.com/haechanmoon/backjoon-study/tree/main/0046-permutations/) | Medium |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
@@ -220,6 +221,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/haechanmoon/backjoon-study/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/haechanmoon/backjoon-study/tree/main/0162-find-peak-element/) | Medium |
 | [0268-missing-number](https://github.com/haechanmoon/backjoon-study/tree/main/0268-missing-number/) | Easy |
 | [0278-first-bad-version](https://github.com/haechanmoon/backjoon-study/tree/main/0278-first-bad-version/) | Easy |
