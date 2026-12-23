@@ -214,6 +214,7 @@
 | [0007-reverse-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0007-reverse-integer/) | Medium |
 | [0013-roman-to-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
+| [0050-powx-n](https://github.com/haechanmoon/backjoon-study/tree/main/0050-powx-n/) | Medium |
 | [0062-unique-paths](https://github.com/haechanmoon/backjoon-study/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/haechanmoon/backjoon-study/tree/main/0070-climbing-stairs/) | Easy |
@@ -287,6 +288,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/haechanmoon/backjoon-study/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/haechanmoon/backjoon-study/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0050-powx-n](https://github.com/haechanmoon/backjoon-study/tree/main/0050-powx-n/) | Medium |
 | [0206-reverse-linked-list](https://github.com/haechanmoon/backjoon-study/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/haechanmoon/backjoon-study/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0326-power-of-three](https://github.com/haechanmoon/backjoon-study/tree/main/0326-power-of-three/) | Easy |
