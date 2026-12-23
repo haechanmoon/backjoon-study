@@ -153,6 +153,7 @@
 | [0049-group-anagrams](https://github.com/haechanmoon/backjoon-study/tree/main/0049-group-anagrams/) | Medium |
 | [0079-word-search](https://github.com/haechanmoon/backjoon-study/tree/main/0079-word-search/) | Medium |
 | [0125-valid-palindrome](https://github.com/haechanmoon/backjoon-study/tree/main/0125-valid-palindrome/) | Easy |
+| [0171-excel-sheet-column-number](https://github.com/haechanmoon/backjoon-study/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0344-reverse-string](https://github.com/haechanmoon/backjoon-study/tree/main/0344-reverse-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/haechanmoon/backjoon-study/tree/main/0412-fizz-buzz/) | Easy |
@@ -216,6 +217,7 @@
 | [0062-unique-paths](https://github.com/haechanmoon/backjoon-study/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/haechanmoon/backjoon-study/tree/main/0070-climbing-stairs/) | Easy |
+| [0171-excel-sheet-column-number](https://github.com/haechanmoon/backjoon-study/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/haechanmoon/backjoon-study/tree/main/0202-happy-number/) | Easy |
 | [0204-count-primes](https://github.com/haechanmoon/backjoon-study/tree/main/0204-count-primes/) | Medium |
