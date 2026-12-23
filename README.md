@@ -218,6 +218,7 @@
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/haechanmoon/backjoon-study/tree/main/0070-climbing-stairs/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/haechanmoon/backjoon-study/tree/main/0171-excel-sheet-column-number/) | Easy |
+| [0172-factorial-trailing-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/haechanmoon/backjoon-study/tree/main/0202-happy-number/) | Easy |
 | [0204-count-primes](https://github.com/haechanmoon/backjoon-study/tree/main/0204-count-primes/) | Medium |
