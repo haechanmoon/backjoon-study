@@ -98,6 +98,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0141-linked-list-cycle](https://github.com/haechanmoon/backjoon-study/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/haechanmoon/backjoon-study/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0166-fraction-to-recurring-decimal](https://github.com/haechanmoon/backjoon-study/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
 | [0202-happy-number](https://github.com/haechanmoon/backjoon-study/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
@@ -153,6 +154,7 @@
 | [0049-group-anagrams](https://github.com/haechanmoon/backjoon-study/tree/main/0049-group-anagrams/) | Medium |
 | [0079-word-search](https://github.com/haechanmoon/backjoon-study/tree/main/0079-word-search/) | Medium |
 | [0125-valid-palindrome](https://github.com/haechanmoon/backjoon-study/tree/main/0125-valid-palindrome/) | Easy |
+| [0166-fraction-to-recurring-decimal](https://github.com/haechanmoon/backjoon-study/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0171-excel-sheet-column-number](https://github.com/haechanmoon/backjoon-study/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0344-reverse-string](https://github.com/haechanmoon/backjoon-study/tree/main/0344-reverse-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -219,6 +221,7 @@
 | [0062-unique-paths](https://github.com/haechanmoon/backjoon-study/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/haechanmoon/backjoon-study/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/haechanmoon/backjoon-study/tree/main/0070-climbing-stairs/) | Easy |
+| [0166-fraction-to-recurring-decimal](https://github.com/haechanmoon/backjoon-study/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0171-excel-sheet-column-number](https://github.com/haechanmoon/backjoon-study/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0172-factorial-trailing-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0189-rotate-array](https://github.com/haechanmoon/backjoon-study/tree/main/0189-rotate-array/) | Medium |
