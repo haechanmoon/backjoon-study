@@ -83,6 +83,7 @@
 | [0322-coin-change](https://github.com/haechanmoon/backjoon-study/tree/main/0322-coin-change/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/haechanmoon/backjoon-study/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0380-insert-delete-getrandom-o1](https://github.com/haechanmoon/backjoon-study/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0384-shuffle-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0384-shuffle-an-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -101,6 +102,7 @@
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/haechanmoon/backjoon-study/tree/main/0268-missing-number/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0380-insert-delete-getrandom-o1](https://github.com/haechanmoon/backjoon-study/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -216,6 +218,7 @@
 | [0204-count-primes](https://github.com/haechanmoon/backjoon-study/tree/main/0204-count-primes/) | Medium |
 | [0268-missing-number](https://github.com/haechanmoon/backjoon-study/tree/main/0268-missing-number/) | Easy |
 | [0326-power-of-three](https://github.com/haechanmoon/backjoon-study/tree/main/0326-power-of-three/) | Easy |
+| [0380-insert-delete-getrandom-o1](https://github.com/haechanmoon/backjoon-study/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0384-shuffle-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0384-shuffle-an-array/) | Medium |
 | [0412-fizz-buzz](https://github.com/haechanmoon/backjoon-study/tree/main/0412-fizz-buzz/) | Easy |
 ## Bit Manipulation
@@ -356,10 +359,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/haechanmoon/backjoon-study/tree/main/0155-min-stack/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/haechanmoon/backjoon-study/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0384-shuffle-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0384-shuffle-an-array/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/haechanmoon/backjoon-study/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0384-shuffle-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0384-shuffle-an-array/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
