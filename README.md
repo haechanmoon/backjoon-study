@@ -213,6 +213,7 @@
 | [0002-add-two-numbers](https://github.com/haechanmoon/backjoon-study/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0007-reverse-integer/) | Medium |
 | [0013-roman-to-integer](https://github.com/haechanmoon/backjoon-study/tree/main/0013-roman-to-integer/) | Easy |
+| [0029-divide-two-integers](https://github.com/haechanmoon/backjoon-study/tree/main/0029-divide-two-integers/) | Medium |
 | [0048-rotate-image](https://github.com/haechanmoon/backjoon-study/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/haechanmoon/backjoon-study/tree/main/0050-powx-n/) | Medium |
 | [0062-unique-paths](https://github.com/haechanmoon/backjoon-study/tree/main/0062-unique-paths/) | Medium |
@@ -231,6 +232,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0029-divide-two-integers](https://github.com/haechanmoon/backjoon-study/tree/main/0029-divide-two-integers/) | Medium |
 | [0078-subsets](https://github.com/haechanmoon/backjoon-study/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/haechanmoon/backjoon-study/tree/main/0136-single-number/) | Easy |
 | [0190-reverse-bits](https://github.com/haechanmoon/backjoon-study/tree/main/0190-reverse-bits/) | Easy |
