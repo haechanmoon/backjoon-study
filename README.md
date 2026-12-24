@@ -86,6 +86,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/haechanmoon/backjoon-study/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0384-shuffle-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0384-shuffle-an-array/) | Medium |
+| [0621-task-scheduler](https://github.com/haechanmoon/backjoon-study/tree/main/0621-task-scheduler/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -107,6 +108,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/haechanmoon/backjoon-study/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0621-task-scheduler](https://github.com/haechanmoon/backjoon-study/tree/main/0621-task-scheduler/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -120,6 +122,7 @@
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/haechanmoon/backjoon-study/tree/main/0268-missing-number/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0621-task-scheduler](https://github.com/haechanmoon/backjoon-study/tree/main/0621-task-scheduler/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -202,6 +205,7 @@
 | ------- | ------- |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0621-task-scheduler](https://github.com/haechanmoon/backjoon-study/tree/main/0621-task-scheduler/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -211,6 +215,7 @@
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/haechanmoon/backjoon-study/tree/main/0334-increasing-triplet-subsequence/) | Medium |
+| [0621-task-scheduler](https://github.com/haechanmoon/backjoon-study/tree/main/0621-task-scheduler/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -438,6 +443,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0621-task-scheduler](https://github.com/haechanmoon/backjoon-study/tree/main/0621-task-scheduler/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
