@@ -229,6 +229,7 @@
 | [0204-count-primes](https://github.com/haechanmoon/backjoon-study/tree/main/0204-count-primes/) | Medium |
 | [0268-missing-number](https://github.com/haechanmoon/backjoon-study/tree/main/0268-missing-number/) | Easy |
 | [0326-power-of-three](https://github.com/haechanmoon/backjoon-study/tree/main/0326-power-of-three/) | Easy |
+| [0371-sum-of-two-integers](https://github.com/haechanmoon/backjoon-study/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/haechanmoon/backjoon-study/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0384-shuffle-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0384-shuffle-an-array/) | Medium |
 | [0412-fizz-buzz](https://github.com/haechanmoon/backjoon-study/tree/main/0412-fizz-buzz/) | Easy |
@@ -241,6 +242,7 @@
 | [0190-reverse-bits](https://github.com/haechanmoon/backjoon-study/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/haechanmoon/backjoon-study/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/haechanmoon/backjoon-study/tree/main/0268-missing-number/) | Easy |
+| [0371-sum-of-two-integers](https://github.com/haechanmoon/backjoon-study/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0461-hamming-distance](https://github.com/haechanmoon/backjoon-study/tree/main/0461-hamming-distance/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
