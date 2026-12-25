@@ -1,18 +1,20 @@
 class Solution {
     public boolean isAnagram(String s, String t) {
-        int[] arr = new int[26];
+        Map<Character, Integer> map = new HashMap<>();
+
         for(char c : s.toCharArray()){
-            arr[c-'a']++;
-        }
-        for(char c : t.toCharArray()){
-            arr[c-'a']--;
+            map.put(c,map.getOrDefault(c, 0)+1);
         }
 
-        for(int v : arr){
-            if(v!=0){
+        for(char c : t.toCharArray()){
+            map.put(c,map.getOrDefault(c, 0)-1);
+        }
+
+        for(int a : map.values()){
+            if(a!=0){
                 return false;
             }
-        }
+        }   
         return true;
     }
 }
