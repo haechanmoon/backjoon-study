@@ -1,15 +1,18 @@
+/*
+left = 0;
+right = length-1;
+*/
+
 class Solution {
     public void moveZeroes(int[] nums) {
-        int insertPos = 0;
-        int n = nums.length;
-        for(int i = 0 ;i<n;i++){
+        int slot = 0;
+        for(int i = 0 ; i<nums.length;i++){
             if(nums[i]!=0){
-                nums[insertPos] = nums[i];
-                insertPos++;
+                int temp = nums[slot];
+                nums[slot] = nums[i];
+                nums[i] = temp;
+                slot++;
             }
-        }
-        for(int i = insertPos;i<n;i++){
-            nums[i] = 0;
         }
     }
 }
