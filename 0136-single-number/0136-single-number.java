@@ -1,9 +1,9 @@
 class Solution {
-    public int singleNumber(int[] nums) {
-        int result = 0;
-        for(int value : nums){
-            result ^= value;
+    public int singleNumber(int[] nums){    
+        int a = nums[0];
+        for(int i = 1 ;i<nums.length;i++){
+            a ^= nums[i];
         }
-        return result;
-    }
+        return a;
+    }   
 }
