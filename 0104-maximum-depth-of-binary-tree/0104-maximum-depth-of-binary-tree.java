@@ -15,11 +15,25 @@
  */
 class Solution {
     public int maxDepth(TreeNode root) {
-        if(root==null){
+        if(root == null){
             return 0;
         }
-        int left = maxDepth(root.left);
-        int right = maxDepth(root.right);
-        return 1+Math.max(left,right);
+        Queue<TreeNode> que = new LinkedList<>();
+        que.offer(root);
+        int depth = 0;
+        while(!que.isEmpty()){
+            int size = que.size();
+            for(int i =0 ; i<size;i++){
+                TreeNode cur = que.poll();
+                if(cur.left!=null){
+                    que.offer(cur.left);
+                }
+                if(cur.right != null){
+                    que.offer(cur.right);
+                }
+            }
+            depth++;
+        }
+        return depth;
     }
 }
