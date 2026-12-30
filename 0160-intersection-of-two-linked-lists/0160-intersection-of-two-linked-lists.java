@@ -9,42 +9,24 @@
  *     }
  * }
  */
-
-/*
-pattern:two pointer, LinkedList, ?
-idea: go to the back. if they didn't same--> seperate them. that is nodes.and opposite.
-complexity: O(n^2);
-edge case: null / I didn't know about that ahah...
-*/
-
 public class Solution {
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
-        int lengthA = length(headA);
-        int lengthB = length(headB);
+        ListNode pA = headA;
+        ListNode pB = headB;
 
-        while(lengthA>lengthB){
-            headA = headA.next;
-            lengthA--;
-        }
-        while(lengthB>lengthA){
-            headB = headB.next;
-            lengthB--;
+        while(pA!=pB){
+            if(pA==null){
+                pA = headB;
+            } else { 
+                pA = pA.next;
+            }
+            if(pB==null){
+                pB = headA;
+            } else{
+                pB = pB.next;
+            }
         }
 
-        while(headA!=headB){
-            headA = headA.next;
-            headB = headB.next;
-        }
-
-        return headA;
-    }
-
-    private int length(ListNode node){
-        int len = 0;
-        while(node.next!=null){
-            node = node.next;
-            len++;
-        }
-        return len;
+        return pA;
     }
 }
