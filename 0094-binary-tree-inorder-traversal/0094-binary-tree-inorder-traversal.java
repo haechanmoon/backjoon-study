@@ -17,15 +17,16 @@ class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
         List<Integer> result = new ArrayList<>();
         Deque<TreeNode> stack = new ArrayDeque<>();
-        TreeNode cur = root;
-        while(cur!=null||!stack.isEmpty()){
-            while(cur!=null){
-                stack.push(cur);
-                cur = cur.left;
+        TreeNode current = root;
+
+        while(current!=null||!stack.isEmpty()){
+            while(current!=null){
+                stack.push(current);
+                current = current.left;
             }
-            cur = stack.pop();
-            result.add(cur.val);
-            cur = cur.right;
+            current = stack.pop();
+            result.add(current.val);
+            current = current.right;
         }
         return result;
     }
