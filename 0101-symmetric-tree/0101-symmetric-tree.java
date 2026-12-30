@@ -17,14 +17,19 @@ class Solution {
     public boolean isSymmetric(TreeNode root) {
         return isMirror(root.left, root.right);
     }
-    
-    private boolean isMirror(TreeNode a, TreeNode b){
-        if(a==null&&b==null){
+
+    private boolean isMirror(TreeNode left, TreeNode right){
+        if(left==null&&right==null){
             return true;
         }
-        if(a==null||b==null){
+        if(left==null||right==null){
             return false;
         }
-        return a.val==b.val && isMirror(a.left, b.right) && isMirror(a.right, b.left);
+
+        if(left.val!=right.val){
+            return false;
+        }
+
+        return isMirror(left.left, right.right) && isMirror(left.right, right.left);
     }
 }
