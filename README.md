@@ -318,6 +318,7 @@
 | [0002-add-two-numbers](https://github.com/haechanmoon/backjoon-study/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/haechanmoon/backjoon-study/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/haechanmoon/backjoon-study/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/haechanmoon/backjoon-study/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0141-linked-list-cycle](https://github.com/haechanmoon/backjoon-study/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/haechanmoon/backjoon-study/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/haechanmoon/backjoon-study/tree/main/0206-reverse-linked-list/) | Easy |
@@ -340,6 +341,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/haechanmoon/backjoon-study/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/haechanmoon/backjoon-study/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -349,6 +351,7 @@
 | [0098-validate-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0101-symmetric-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/haechanmoon/backjoon-study/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0200-number-of-islands](https://github.com/haechanmoon/backjoon-study/tree/main/0200-number-of-islands/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/haechanmoon/backjoon-study/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 ## Breadth-First Search
@@ -358,6 +361,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/haechanmoon/backjoon-study/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0200-number-of-islands](https://github.com/haechanmoon/backjoon-study/tree/main/0200-number-of-islands/) | Medium |
 | [0322-coin-change](https://github.com/haechanmoon/backjoon-study/tree/main/0322-coin-change/) | Medium |
 ## Binary Tree
@@ -371,6 +375,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/haechanmoon/backjoon-study/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/haechanmoon/backjoon-study/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/haechanmoon/backjoon-study/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/haechanmoon/backjoon-study/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
