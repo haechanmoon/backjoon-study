@@ -13,17 +13,13 @@
  *     }
  * }
  */
- /*
- preorder는 뭐야. 루트-> 오-> 왼
- inorder left-> root -> right
- */
 class Solution {
-    private int preIdx = 0;
-    private Map<Integer, Integer> map = new HashMap<>();
+    private int preIndex = 0;
+    private Map<Integer, Integer> inorderIndex = new HashMap<>();
 
     public TreeNode buildTree(int[] preorder, int[] inorder) {
-        for(int i =0  ;i<inorder.length;i++){
-            map.put(inorder[i], i);
+        for(int i =0;i<inorder.length;i++){
+            inorderIndex.put(inorder[i],i);
         }
         return build(preorder, 0, inorder.length-1);
     }
@@ -33,11 +29,11 @@ class Solution {
             return null;
         }
 
-        int rootVal = preorder[preIdx++];
-        TreeNode root = new TreeNode(rootVal);
-        int mid = map.get(rootVal);
+        TreeNode root = new TreeNode(preorder[preIndex++]);
+        int mid = inorderIndex.get(root.val);
+
         root.left = build(preorder, left, mid-1);
         root.right = build(preorder, mid+1, right);
-        return root;        
+        return root;
     }
 }
