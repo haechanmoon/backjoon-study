@@ -14,19 +14,18 @@
  * }
  */
 class Solution {
-    private Long prev = null;
-
     public boolean isValidBST(TreeNode root) {
-        if(root==null){
+        return dfs(root, Long.MIN_VALUE, Long.MAX_VALUE);
+    }
+
+    private boolean dfs(TreeNode root, long min, long max){
+        if(root == null){
             return true;
         }
-        if(!isValidBST(root.left)){
+        if(root.val<=min||root.val>=max){
             return false;
         }
-        if(prev != null && root.val<=prev){
-            return false;
-        }
-        prev = (long) root.val;
-        return isValidBST(root.right);
+
+        return dfs(root.left, min, root.val) && dfs(root.right, root.val, max);
     }
 }
