@@ -16,19 +16,27 @@
 class Solution {
     public List<List<Integer>> levelOrder(TreeNode root) {
         List<List<Integer>> result = new ArrayList<>();
-        dfs(root, 0, result);
-        return result;
-    }
-
-    private void dfs(TreeNode node, int level, List<List<Integer>> result){
-        if(node == null){
-            return ;
-        } 
-        if(level==result.size()){
-            result.add(new ArrayList<>());
+        if(root==null){
+            return result;
         }
-        result.get(level).add(node.val);
-        dfs(node.left, level+1, result);
-        dfs(node.right, level+1, result);
+
+        Queue<TreeNode> que = new LinkedList<>();
+        que.offer(root);
+        while(!que.isEmpty()){
+            List<Integer> levels = new ArrayList<>();
+            int size = que.size();
+            for(int i = 0; i<size;i++){
+                TreeNode cur = que.poll();
+                levels.add(cur.val);
+                if(cur.left!=null){
+                    que.offer(cur.left);
+                }
+                if(cur.right!=null){
+                    que.offer(cur.right);
+                }
+            }
+            result.add(levels);
+        }
+        return result;
     }
 }
