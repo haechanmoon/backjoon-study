@@ -14,12 +14,8 @@
  * }
  */
 
-/*
-if level = odd --> left to right
-if level = even --> right to left
-TreeNode has own level ==> write down on map! while cur--> null;
 
-*/
+
 
 class Solution {
     public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
@@ -28,30 +24,30 @@ class Solution {
             return result;
         }
 
+        TreeNode cur = root;
         Queue<TreeNode> que = new LinkedList<>();
-        que.offer(root);
-        boolean leftToRight = true;
-        
+        que.offer(cur);
         while(!que.isEmpty()){
             int size = que.size();
-            LinkedList<Integer> level = new LinkedList<>();
-            for(int i =0 ;i<size;i++){
-                TreeNode node = que.poll();
-                if(leftToRight){
-                    level.addLast(node.val);
+            List<Integer> levels = new ArrayList<>();
+            for(int i = 0 ;i<size;i++){
+                TreeNode node= que.poll();
+                if(result.size()%2==0){
+                    levels.addLast(node.val);
                 } else{
-                    level.addFirst(node.val);
+                    levels.addFirst(node.val);
                 }
+                
                 if(node.left!=null){
                     que.offer(node.left);
                 }
-                if(node.right!=null){
+                if(node.right != null){
                     que.offer(node.right);
                 }
             }
-            result.add(level);
-            leftToRight = !leftToRight;
+            result.add(levels);
         }
         return result;
     }
+    
 }
