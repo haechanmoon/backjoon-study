@@ -1,20 +1,16 @@
 class Solution {
-
-    public List<List<Integer>> result = new ArrayList<>();
-    public boolean[] isVisited;
-
     public List<List<Integer>> subsets(int[] nums) {
-        List<Integer> current =  new ArrayList<>();
-        dfs(nums,0,current);
-        return result;
-    }
-
-    public void dfs(int[] nums, int start, List<Integer> current){
-        result.add(new ArrayList<>(current));
-        for(int i = start; i<nums.length; i++){
-            current.add(nums[i]);
-            dfs(nums,i+1,current);
-            current.remove(current.size()-1);
+        List<List<Integer>> result = new ArrayList<>();
+        List<Integer> lists = new ArrayList<>();
+        result.add(lists);
+        for(int i = 0 ;i<nums.length;i++){
+            int size = result.size();
+            for(int j = 0 ;j<size;j++){
+                List<Integer> arr = new ArrayList<>(result.get(j));
+                arr.add(nums[i]);
+                result.add(arr);
+            }
         }
+        return result;
     }
 }
