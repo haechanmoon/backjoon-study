@@ -84,6 +84,7 @@
 | [0283-move-zeroes](https://github.com/haechanmoon/backjoon-study/tree/main/0283-move-zeroes/) | Easy |
 | [0322-coin-change](https://github.com/haechanmoon/backjoon-study/tree/main/0322-coin-change/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/haechanmoon/backjoon-study/tree/main/0334-increasing-triplet-subsequence/) | Medium |
+| [0347-top-k-frequent-elements](https://github.com/haechanmoon/backjoon-study/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/haechanmoon/backjoon-study/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0384-shuffle-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0384-shuffle-an-array/) | Medium |
@@ -107,6 +108,7 @@
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/haechanmoon/backjoon-study/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/haechanmoon/backjoon-study/tree/main/0268-missing-number/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/haechanmoon/backjoon-study/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/haechanmoon/backjoon-study/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -124,6 +126,7 @@
 | [0217-contains-duplicate](https://github.com/haechanmoon/backjoon-study/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/haechanmoon/backjoon-study/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/haechanmoon/backjoon-study/tree/main/0268-missing-number/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/haechanmoon/backjoon-study/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0621-task-scheduler](https://github.com/haechanmoon/backjoon-study/tree/main/0621-task-scheduler/) | Medium |
 ## Two Pointers
@@ -204,10 +207,12 @@
 | [0191-number-of-1-bits](https://github.com/haechanmoon/backjoon-study/tree/main/0191-number-of-1-bits/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/haechanmoon/backjoon-study/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0347-top-k-frequent-elements](https://github.com/haechanmoon/backjoon-study/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/haechanmoon/backjoon-study/tree/main/0169-majority-element/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/haechanmoon/backjoon-study/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/haechanmoon/backjoon-study/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0621-task-scheduler](https://github.com/haechanmoon/backjoon-study/tree/main/0621-task-scheduler/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
@@ -455,11 +460,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0347-top-k-frequent-elements](https://github.com/haechanmoon/backjoon-study/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0621-task-scheduler](https://github.com/haechanmoon/backjoon-study/tree/main/0621-task-scheduler/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/haechanmoon/backjoon-study/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0347-top-k-frequent-elements](https://github.com/haechanmoon/backjoon-study/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -476,4 +483,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/haechanmoon/backjoon-study/tree/main/0200-number-of-islands/) | Medium |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0347-top-k-frequent-elements](https://github.com/haechanmoon/backjoon-study/tree/main/0347-top-k-frequent-elements/) | Medium |
 <!---LeetCode Topics End-->
